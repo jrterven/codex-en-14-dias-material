@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="540pt" height="338.4pt" viewBox="0 0 540 338.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Gastos por categoría · noviembre de 2026</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Gastos por categoría · noviembre de 2026</dc:title>
+    <dc:date>2026-12-10T17:44:07.230585</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 338.4
+L 540 338.4
+L 540 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 126.9 285.2712
+L 519.48 285.2712
+L 519.48 77.832
+L 126.9 77.832
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 126.9 285.2712
+L 126.9 77.832
+" clip-path="url(#p7fc6c78e71)" style="fill: none; stroke: #d9e4ea; stroke-width: 0.85; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #435972" x="126.9" y="301.629481" transform="rotate(-0 126.9 301.629481)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 207.018367 285.2712
+L 207.018367 77.832
+" clip-path="url(#p7fc6c78e71)" style="fill: none; stroke: #d9e4ea; stroke-width: 0.85; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #435972" x="207.018367" y="301.629481" transform="rotate(-0 207.018367 301.629481)">2,000</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 287.136735 285.2712
+L 287.136735 77.832
+" clip-path="url(#p7fc6c78e71)" style="fill: none; stroke: #d9e4ea; stroke-width: 0.85; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #435972" x="287.136735" y="301.629481" transform="rotate(-0 287.136735 301.629481)">4,000</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 367.255102 285.2712
+L 367.255102 77.832
+" clip-path="url(#p7fc6c78e71)" style="fill: none; stroke: #d9e4ea; stroke-width: 0.85; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #435972" x="367.255102" y="301.629481" transform="rotate(-0 367.255102 301.629481)">6,000</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 447.373469 285.2712
+L 447.373469 77.832
+" clip-path="url(#p7fc6c78e71)" style="fill: none; stroke: #d9e4ea; stroke-width: 0.85; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #435972" x="447.373469" y="301.629481" transform="rotate(-0 447.373469 301.629481)">8,000</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #435972" x="323.19" y="321.275419" transform="rotate(-0 323.19 321.275419)">Importe en MXN</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11"/>
+     <g id="text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162b42" x="116.9" y="98.919934" transform="rotate(-0 116.9 98.919934)">Vivienda</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12"/>
+     <g id="text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162b42" x="116.9" y="123.83157" transform="rotate(-0 116.9 123.83157)">Alimentación</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13"/>
+     <g id="text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162b42" x="116.9" y="148.743207" transform="rotate(-0 116.9 148.743207)">Servicios</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14"/>
+     <g id="text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162b42" x="116.9" y="173.654844" transform="rotate(-0 116.9 173.654844)">Transporte</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15"/>
+     <g id="text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162b42" x="116.9" y="198.566481" transform="rotate(-0 116.9 198.566481)">Trabajo</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16"/>
+     <g id="text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162b42" x="116.9" y="223.478118" transform="rotate(-0 116.9 223.478118)">Salud</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_17"/>
+     <g id="text_13">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162b42" x="116.9" y="248.389755" transform="rotate(-0 116.9 248.389755)">Ocio</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_18"/>
+     <g id="text_14">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162b42" x="116.9" y="273.301391" transform="rotate(-0 116.9 273.301391)">Compras</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 126.9 87.261055
+L 458.389745 87.261055
+L 458.389745 101.460688
+L 126.9 101.460688
+z
+" clip-path="url(#p7fc6c78e71)" style="fill: #08746c"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 126.9 112.172691
+L 275.163045 112.172691
+L 275.163045 126.372324
+L 126.9 126.372324
+z
+" clip-path="url(#p7fc6c78e71)" style="fill: #8cb2c7"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 126.9 137.084328
+L 208.747322 137.084328
+L 208.747322 151.283961
+L 126.9 151.283961
+z
+" clip-path="url(#p7fc6c78e71)" style="fill: #8cb2c7"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 126.9 161.995965
+L 207.539137 161.995965
+L 207.539137 176.195598
+L 126.9 176.195598
+z
+" clip-path="url(#p7fc6c78e71)" style="fill: #8cb2c7"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 126.9 186.907602
+L 198.321519 186.907602
+L 198.321519 201.107235
+L 126.9 201.107235
+z
+" clip-path="url(#p7fc6c78e71)" style="fill: #8cb2c7"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 126.9 211.819239
+L 192.268175 211.819239
+L 192.268175 226.018872
+L 126.9 226.018872
+z
+" clip-path="url(#p7fc6c78e71)" style="fill: #8cb2c7"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 126.9 236.730876
+L 174.410192 236.730876
+L 174.410192 250.930509
+L 126.9 250.930509
+z
+" clip-path="url(#p7fc6c78e71)" style="fill: #8cb2c7"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 126.9 261.642512
+L 172.230972 261.642512
+L 172.230972 275.842145
+L 126.9 275.842145
+z
+" clip-path="url(#p7fc6c78e71)" style="fill: #8cb2c7"/>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 600; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162b42" x="465.199806" y="97.672121" transform="rotate(-0 465.199806 97.672121)">8,275.00</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 600; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162b42" x="281.973106" y="122.583758" transform="rotate(-0 281.973106 122.583758)">3,701.10</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 600; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162b42" x="215.557383" y="147.495395" transform="rotate(-0 215.557383 147.495395)">2,043.16</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 600; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162b42" x="214.349198" y="172.407032" transform="rotate(-0 214.349198 172.407032)">2,013.00</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 600; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162b42" x="205.13158" y="197.318668" transform="rotate(-0 205.13158 197.318668)">1,782.90</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 600; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162b42" x="199.078237" y="222.230305" transform="rotate(-0 199.078237 222.230305)">1,631.79</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 600; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162b42" x="181.220253" y="247.141942" transform="rotate(-0 181.220253 247.141942)">1,186.00</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 600; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162b42" x="179.041033" y="272.053579" transform="rotate(-0 179.041033 272.053579)">1,131.60</text>
+   </g>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162b42" x="28.08" y="28.0872" transform="rotate(-0 28.08 28.0872)">Gastos por categoría</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #435972" x="28.08" y="50.0832" transform="rotate(-0 28.08 50.0832)">Noviembre de 2026     42 movimientos     21,764.55 MXN en total</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7fc6c78e71">
+   <rect x="126.9" y="77.832" width="392.58" height="207.4392"/>
+  </clipPath>
+ </defs>
+</svg>

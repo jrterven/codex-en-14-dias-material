@@ -1,0 +1,43 @@
+id,fecha,comercio,concepto,categoria,medio_pago,importe,moneda,requiere_revision
+G001,2026-11-01,Administración Jacaranda,Renta del departamento,Vivienda,Transferencia,7800.00,MXN,sí
+G002,2026-11-01,Mercado La Alameda,"Fruta, avena y verduras",Alimentación,Efectivo,386.50,MXN,no
+G003,2026-11-02,Movilidad Urbana,Recarga de autobús,Transporte,Efectivo,42.00,MXN,no
+G004,2026-11-03,Red del Barrio,Internet de casa,Servicios,Tarjeta de débito,549.00,MXN,sí
+G005,2026-11-03,Café La Esquina,Desayuno,Alimentación,Tarjeta de débito,118.50,MXN,no
+G006,2026-11-04,Papelería Horizonte,Papel y tinta para el trabajo,Trabajo,Tarjeta de crédito,500.00,MXN,sí
+G007,2026-11-05,Estacionamiento Central,Estacionamiento por visita,Transporte,Efectivo,65.00,MXN,no
+G008,2026-11-05,Servicio de Agua,Recibo de agua,Servicios,Transferencia,245.00,MXN,no
+G009,2026-11-06,Mercado La Alameda,Despensa de la semana,Alimentación,Tarjeta de débito,673.25,MXN,sí
+G010,2026-11-07,Farmacia del Parque,Medicamentos,Salud,Tarjeta de débito,298.90,MXN,no
+G011,2026-11-07,Cine Alameda,Boletos para el cine,Ocio,Tarjeta de crédito,224.00,MXN,no
+G012,2026-11-08,Estación El Roble,Gasolina,Transporte,Tarjeta de crédito,820.00,MXN,sí
+G013,2026-11-09,Cocina Las Flores,Comida del domingo,Alimentación,Tarjeta de débito,236.50,MXN,no
+G014,2026-11-10,Impresos Punto y Línea,Impresión y encuadernado,Trabajo,Transferencia,315.00,MXN,no
+G015,2026-11-11,Servicio de Electricidad,Recibo de luz,Servicios,Tarjeta de débito,482.36,MXN,no
+G016,2026-11-11,Movilidad Urbana,Recarga de metro,Transporte,Efectivo,30.00,MXN,no
+G017,2026-11-12,Librería Lumbre,Libro de cocina,Ocio,Tarjeta de débito,349.00,MXN,no
+G018,2026-11-13,Casa y Agua,Filtro de repuesto,Compras,Tarjeta de crédito,649.00,MXN,sí
+G019,2026-11-14,Mercado La Alameda,Despensa y productos frescos,Alimentación,Tarjeta de débito,574.60,MXN,sí
+G020,2026-11-15,Consultorio Jacinto,Consulta general,Salud,Transferencia,650.00,MXN,sí
+G021,2026-11-16,Mensajería Circuito,Envío de documentos,Trabajo,Tarjeta de débito,149.90,MXN,no
+G022,2026-11-16,Movilidad Urbana,Viaje de regreso,Transporte,Tarjeta de débito,74.00,MXN,no
+G023,2026-11-17,Red del Barrio,Plan de telefonía móvil,Servicios,Tarjeta de débito,279.00,MXN,no
+G024,2026-11-18,Cocina Las Flores,Comida con amistades,Alimentación,Tarjeta de crédito,375.00,MXN,no
+G025,2026-11-19,Foro Cauce,Entrada a una exposición,Ocio,Tarjeta de débito,180.00,MXN,no
+G026,2026-11-19,Administración Jacaranda,Cuota de mantenimiento,Vivienda,Transferencia,475.00,MXN,no
+G027,2026-11-20,Café La Esquina,Café y pan,Alimentación,Efectivo,99.50,MXN,no
+G028,2026-11-21,Agenda Norte,Suscripción de trabajo,Trabajo,Tarjeta de crédito,239.00,MXN,no
+G029,2026-11-21,Farmacia del Parque,Material para el botiquín,Salud,Tarjeta de débito,182.90,MXN,no
+G030,2026-11-22,Tienda Arce,Toallas para casa,Compras,Tarjeta de crédito,324.00,MXN,no
+G031,2026-11-23,Estación El Roble,Gasolina,Transporte,Tarjeta de crédito,767.50,MXN,sí
+G032,2026-11-24,Mercado La Alameda,Despensa para fin de mes,Alimentación,Tarjeta de débito,850.75,MXN,sí
+G033,2026-11-25,Servicio de Gas,Recarga de gas,Servicios,Transferencia,367.80,MXN,no
+G034,2026-11-25,Movilidad Urbana,Traslado a una cita,Transporte,Tarjeta de débito,125.50,MXN,no
+G035,2026-11-26,Foro Cauce,Entrada a un concierto,Ocio,Efectivo,165.00,MXN,no
+G036,2026-11-27,Electrónica Cima,Adaptador de corriente,Trabajo,Tarjeta de crédito,579.00,MXN,sí
+G037,2026-11-28,Mercado La Alameda,Verduras y granos,Alimentación,Efectivo,386.50,MXN,no
+G038,2026-11-28,Tienda Arce,Insumos de limpieza,Compras,Tarjeta de débito,158.60,MXN,no
+G039,2026-11-29,Óptica Brisa,Reparación de lentes,Salud,Tarjeta de débito,499.99,MXN,no
+G040,2026-11-29,Movilidad Urbana,Viaje al centro,Transporte,Tarjeta de débito,89.00,MXN,no
+G041,2026-11-30,Red del Barrio,Mantenimiento del módem,Servicios,Transferencia,120.00,MXN,no
+G042,2026-11-30,Cine Alameda,Boletos y dulcería,Ocio,Tarjeta de crédito,268.00,MXN,no
