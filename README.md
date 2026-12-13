@@ -6,7 +6,7 @@ Aquí encontrarás los archivos de práctica de **Codex en 14 días**. El Día 1
 
 | Material | Para qué sirve |
 | --- | --- |
-| [Descargar gastos.csv](https://raw.githubusercontent.com/jrterven/codex-en-14-dias-material/dia-01-v1/dia-01/gastos.csv) | Archivo de partida para las tres tareas |
+| [Descargar gastos.csv](https://raw.githubusercontent.com/jrterven/codex-en-14-dias-material/dia-01-v1.1/dia-01/gastos.csv) | Archivo de partida para las tres tareas |
 | [Guía del Día 1](dia-01/README.md) | Cómo guardar el CSV, qué contiene y cómo comprobar los resultados |
 | [Gráfica de referencia](dia-01/ejemplos/gastos-por-categoria.svg) | Subtotales por categoría para cotejar tu gráfica |
 | [CSV con la columna de revisión](dia-01/ejemplos/gastos-con-revision.csv) | Ejemplo de cómo queda el archivo después de la tercera tarea |
